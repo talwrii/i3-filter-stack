@@ -1,0 +1,12 @@
+[build-system]
+requires = [ "hatchling",]
+build-backend = "hatchling.build"
+
+[project]
+name = "i3-filter-stack"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [ "i3ipc",]
+
+[project.scripts]
+i3-filter-stack = "i3_filter_stack.main:main"
